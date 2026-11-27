@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-supply-chain-hash-pin"
+version = "0.1.0"
+description = "Pins and verifies SHA-256 digests of MCP tool definitions, schemas, and binaries to catch rug-pull updates"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+mcp-supply-chain-hash-pin = "mcp_supply_chain_hash_pin.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mcp_supply_chain_hash_pin*"]
